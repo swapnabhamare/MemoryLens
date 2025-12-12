@@ -1,0 +1,8 @@
+{
+  "name": "MemoryLens",
+  "description": "AI Companion for Dementia Patients providing real-time recognition, routine guidance, and safety monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
